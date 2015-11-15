@@ -17,8 +17,8 @@ Subsystem | Assigned To | Current Status | Remarks
 -------|-------------|-----------------|------
 Staging Post | UKMO | Fully Integrated |
 Security Services | MF | Working Locally |
-Database | BoM | Not Started |
-Solr | BoM? | Not Started |
+Database | UKMO | Fully Integrated |
+Solr | UKMO | Fully Integrated |
 Data Services | BoM | Working Locally | PR created and ready for review.
 User Portal | KMA | Not Started | Work scheduled for Sep/Oct
 Admin Portal | KMA | Not Started | Work scheduled for Sep/Oct

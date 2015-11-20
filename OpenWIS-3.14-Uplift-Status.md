@@ -19,7 +19,7 @@ Staging Post | UKMO | Fully Integrated |
 Security Services | MF | Working Locally |
 Database | UKMO | Fully Integrated |
 Solr | UKMO | Fully Integrated |
-Data Services | BoM | Working Locally | PR created and ready for review.
+Data Services | BoM | Integrated | PR Merged, Tests currently failing.
 User Portal | KMA | Not Started | Work scheduled for Sep/Oct
 Admin Portal | KMA | Not Started | Work scheduled for Sep/Oct
 

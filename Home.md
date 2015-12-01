@@ -1,8 +1,8 @@
 # Welcome to the openwis wiki!
 
 ## Waffle Board 
-(Nicer view of Issues)
-https://waffle.io/OpenWIS/openwis
+* https://waffle.io/OpenWIS/openwis (Nicer view of Issues)
 
 ## Nightly Build
-https://openwis-association.ci.cloudbees.com/job/openwis-nightly/
+OpenWIS builds nightly on Jenkins under Cloudbees
+* https://openwis-association.ci.cloudbees.com/job/openwis-nightly/

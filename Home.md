@@ -1,6 +1,7 @@
 # Welcome to the openwis wiki!
 
-## Waffle Board (Nicer view of Issues)
+## Waffle Board 
+(Nicer view of Issues)
 https://waffle.io/OpenWIS/openwis
 
 ## Nightly Build

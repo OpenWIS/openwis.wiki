@@ -16,10 +16,10 @@ Definitions:
 Subsystem | Assigned To | Current Status | Remarks
 -------|-------------|-----------------|------
 Staging Post | UKMO | Fully Integrated |
-Security Services | MF | Working Locally |
+Security Services | MF | Fully Integrated | OpenAM is patched and not automated
 Database | UKMO | Fully Integrated |
 Solr | UKMO | Fully Integrated |
-Data Services | BoM | Integrated | PR Merged, Tests currently failing.
+Data Services | BoM | Fully Integrated |
 User Portal | KMA | Not Started | Work scheduled for Sep/Oct
 Admin Portal | KMA | Not Started | Work scheduled for Sep/Oct
 

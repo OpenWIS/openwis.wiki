@@ -34,8 +34,8 @@ Module | Assigned To | Current Status | Remarks
 -------|-------------|----------------|---------
 Staging Post | UKMO | Integrated | Manual tests have been written and are passing locally and on Integration.
 Security Services | MF | Integrated | JMeter tests written and passing locally and on Integration. OpenAM not automated
-Database | UKMO | Integrated | 
-Solr | UKMO | Integrated| 
+Database | UKMO | Complete | 
+Solr | UKMO | Complete | 
 Data Services | BoM | Complete | 
 User Portal | BoM | Complete | 
 Admin Portal | BoM | Complete | 

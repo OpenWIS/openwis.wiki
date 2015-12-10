@@ -16,7 +16,7 @@ Definitions:
 Subsystem | Assigned To | Current Status | Remarks
 -------|-------------|-----------------|------
 Staging Post | UKMO | Fully Integrated |
-Security Services | MF | Fully Integrated | OpenAM is patched and not automated
+Security Services | MF | Fully Integrated | OpenAM is patched and not automated and therefore the Security Service Stack is manually configured and saved as an image
 Database | UKMO | Fully Integrated |
 Solr | UKMO | Fully Integrated |
 Data Services | BoM | Fully Integrated |
@@ -32,8 +32,8 @@ Admin Portal | KMA | Not Started | Work scheduled for Sep/Oct
 
 Module | Assigned To | Current Status | Remarks
 -------|-------------|----------------|---------
-Staging Post | UKMO | Integrated | Manual tests have been written and are passing locally and on Integration.
-Security Services | MF | Integrated | JMeter tests written and passing locally and on Integration. OpenAM not automated
+Staging Post | UKMO | Complete | Manual tests have been written and are passing locally and on Integration.
+Security Services | MF | Complete | JMeter tests written and passing locally and on Integration.
 Database | UKMO | Complete | 
 Solr | UKMO | Complete | 
 Data Services | BoM | Complete | 

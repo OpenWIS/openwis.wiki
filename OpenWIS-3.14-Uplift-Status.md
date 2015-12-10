@@ -32,8 +32,8 @@ Admin Portal | KMA | Not Started | Work scheduled for Sep/Oct
 
 Module | Assigned To | Current Status | Remarks
 -------|-------------|----------------|---------
-Staging Post | KMA | Passing Locally | Manual tests have been written and are passing locally.  Not yet automated.
-Security Services | MF | Passing Locally | JMeter tests written and passing locally.
+Staging Post | UKMO | Integrated | Manual tests have been written and are passing locally and on Integration.
+Security Services | MF | Integrated | JMeter tests written and passing locally and on Integration. OpenAM not automated
 Database | UKMO | Integrated | 
 Solr | UKMO | Integrated| 
 Data Services | BoM | Complete | 

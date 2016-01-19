@@ -20,8 +20,8 @@ Security Services | MF | Fully Integrated | OpenAM is patched and not automated 
 Database | UKMO | Fully Integrated |
 Solr | UKMO | Fully Integrated |
 Data Services | BoM | Fully Integrated |
-User Portal | KMA | In Progress | Work scheduled for Dec
-Admin Portal | KMA | In Progress | Work scheduled for Dec
+User Portal | KMA | Fully Integrated | Only Integrated with Security Service with downgraded java version
+Admin Portal | KMA | Fully Integrated | Only Integrated with Security Service with downgraded java version
 
 ## Automated Tests
 

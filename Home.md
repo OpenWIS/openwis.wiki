@@ -1,7 +1,5 @@
 # Welcome to the openwis wiki!
 
-__TOC__
-
 ## Waffle Board 
 * https://waffle.io/OpenWIS/openwis (Nicer view of Issues)
 

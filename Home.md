@@ -1,5 +1,10 @@
 # Welcome to the openwis wiki!
 
+## About WIS
+
+* http://openwis.io (new)
+* https://www.wmo.int/pages/prog/www/WIS/
+
 ## Waffle Board 
 * https://waffle.io/OpenWIS/openwis (Nicer view of Issues)
 

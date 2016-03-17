@@ -5,9 +5,6 @@
 * http://openwis.io (new)
 * https://www.wmo.int/pages/prog/www/WIS/
 
-## Developer Onboarding
-TBD
-
 ## Waffle Board 
 * https://waffle.io/OpenWIS/openwis (Nicer view of Issues)
 
@@ -17,3 +14,6 @@ OpenWIS builds nightly on Jenkins under Cloudbees
 
 ## General AWS & Cloudbees Issues (test stacks)
 * https://github.com/OpenWIS/openwis-deploy/issues/6
+
+## Developer Onboarding
+TBD

@@ -4,6 +4,9 @@
   * [[3.13 Release Notes | v3.13:-Release-Notes]]
   * [[3.14 Deployment Guide | v3.14:-Deployment-Instructions]]
   * [[3.14 Uplift Status | OpenWIS-3.14-Uplift-Status]]
+* Development
+  * [[Working with Git | http://openwis.github.io/openwis]]
+  * [[ Getting Started ]]
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]
   * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]

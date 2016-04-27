@@ -1,6 +1,6 @@
 * [[Home]]
 * Releases
-  * [[ Download Latest/Older releases | http://repository-openwis-association.forge.cloudbees.com/openwis/ ]]
+  * [[ Download releases | http://repository-openwis-association.forge.cloudbees.com/openwis/ ]]
   * [[3.13 Deployment Guide | v3.13:-Deployment-Instructions ]]
   * [[3.13 Release Notes | v3.13:-Release-Notes]]
   * [[3.14 Deployment Guide | v3.14:-Deployment-Instructions]]

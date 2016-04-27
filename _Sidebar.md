@@ -6,4 +6,5 @@
   * [[3.14 Uplift Status | OpenWIS-3.14-Uplift-Status]]
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]
+  * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]
   

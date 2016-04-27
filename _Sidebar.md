@@ -8,6 +8,7 @@
 * Development
   * [[Working with Git | http://openwis.github.io/openwis]]
   * [[ Getting Started ]]
+  * [[CI Builds | https://openwis-association.ci.cloudbees.com/]]
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]
   * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]

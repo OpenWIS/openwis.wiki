@@ -12,5 +12,6 @@
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]
   * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]
+  * [[Automated Deployment | https://github.com/OpenWIS/openwis-deploy]]
 * Forum
   * [[Join the Forum | http://openwis.io/cms/index.php/forum]]  

@@ -7,7 +7,7 @@
   * [[3.14 Uplift Status | OpenWIS-3.14-Uplift-Status]]
 * Development
   * [[Working with Git | http://openwis.github.io/openwis]]
-  * [[ Getting Started ]]
+  * [[ Getting Started | GettingStarted ]]
   * [[CI Builds | https://openwis-association.ci.cloudbees.com/]]
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]

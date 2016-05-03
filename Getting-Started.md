@@ -1,5 +1,3 @@
-# Getting Started
-
 This document will describe the process for setting up a development environment
 in Windows and Linux.
 

@@ -258,7 +258,7 @@ The set of forwarded ports is listed here:
 
 
 Service | VM | Guest Post | Host Port
---------+----+------------+-----------
+--------|----|------------|-----------
 SSH | db | 22 | 2221
 SSH | data | 22 | 2222
 SSH | portals | 22 | 2223

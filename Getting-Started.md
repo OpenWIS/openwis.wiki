@@ -363,3 +363,7 @@ Now you can debug OpenWIS any time Vagrant is running.  To do so:
 
 If all goes according to plan, you will be taken (or asked to be taken) to the Debug perspective, where you can use all of Eclipse's
 debugging tools.
+
+## Contributing Changes
+
+For contributing changes back to the main repository, see [Making Contributions](Making-Contributions.md).

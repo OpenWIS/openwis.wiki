@@ -366,4 +366,4 @@ debugging tools.
 
 ## Contributing Changes
 
-For contributing changes back to the main repository, see [Making Contributions](Making-Contributions.md).
+For contributing changes back to the main repository, see [Making Contributions](Making-Contributions).

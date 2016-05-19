@@ -30,7 +30,7 @@ individual copies.
 
 In order to create a fork:
 
-1. Log into GitHub and go to the [OpenWIS GitHub repositor](https://github.com/OpenWIS/openwis).
+1. Log into GitHub and go to the [OpenWIS GitHub repository](https://github.com/OpenWIS/openwis).
 
 2. Click "Fork".  You should be redirected to a complete copy of the OpenWIS repository which
     now resides in your account.

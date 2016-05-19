@@ -8,6 +8,7 @@
 * Development
   * [[Working with Git | http://openwis.github.io/openwis]]
   * [[ Getting Started | Getting-Started ]]
+  * [[ Making Contributions | Making-Contributions ]]
   * [[CI Builds | https://openwis-association.ci.cloudbees.com/]]
 * Testing
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]

@@ -17,4 +17,4 @@ OpenWIS builds nightly on Jenkins under Cloudbees
 
 ## Developer Onboarding
 * Git - http://openwis.github.io/openwis/
-* TBD - Windows and Linux: HowTo setup Maven, Java JDK, Eclipse(!)   
+* Developer Platform - https://github.com/OpenWIS/openwis/wiki/Getting-Started/   

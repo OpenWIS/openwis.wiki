@@ -14,5 +14,7 @@
   * [[OpenWIS Test Approach | OpenWIS-Testing-Regime]]
   * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]
   * [[Automated Deployment | https://github.com/OpenWIS/openwis-deploy]]
-* Forum
+* Support
+  * [[Trouble Shooting | http://openwis.io/cms/index.php/forum]]  
   * [[Join the Forum | http://openwis.io/cms/index.php/forum]]  
+  * Contact cmteam@metoffice.gov.uk

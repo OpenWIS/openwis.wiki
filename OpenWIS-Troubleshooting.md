@@ -1,0 +1,27 @@
+#OpenWIS Troubleshooting
+
+## Purpose and structure
+This page is for the benefit of developers / integrators or support users. 
+
+## Page Structure 
+Currently there are 3 lightwwight repositories which contribute to the OpenWIS software as well as the automatic deployment and testing 
+
+* OpenWIS Code (See https://github.com/OpenWIS/openwis)
+   * See the [[Openwis Wiki | https://github.com/OpenWIS/openwis/wiki]] and issues sections
+
+
+* OpenWIS Integration Issues (See https://github.com/OpenWIS/openwis-deploy)
+   * See the [[Openwis Deploy Wiki | https://github.com/OpenWIS/openwis-deploy/wiki]] and issues sections
+
+* OpenWIS Test Issues (See https://github.com/OpenWIS/openwis-automated-tests)
+   * See the [[Openwis Test Wiki | https://github.com/OpenWIS/openwis-automated-tests/wiki]] and issues sections
+
+##Viewing information / issues
+
+Each repository can be accessed via the [[main OpenWIS page | https://github.com/OpenWIS/ ]] as well as other projects within the OpenWIS association.
+
+## General Integration Issues
+
+Some Issues for convenience which occasionally need attention are also documented here below for supporting integration:
+
+* Cloudbees IP Change - See https://github.com/OpenWIS/openwis-deploy/issues/6

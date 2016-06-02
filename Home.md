@@ -1,20 +1,16 @@
 # Welcome to the openwis wiki!
 
-## About WIS
+The Menu to the right will help you navigate the wiki and cover topics from software Releases to how to get involved from development to testing and support.
+
+### About WIS
 
 * http://openwis.io (new)
 * https://www.wmo.int/pages/prog/www/WIS/
 
-## Waffle Board 
-* https://waffle.io/OpenWIS/openwis (Nicer view of Issues)
+### Tasks / Issues 
+* Main - https://waffle.io/OpenWIS/openwis (Nicer view of Github Issues)
+* Integration - https://waffle.io/OpenWIS/openwis-deploy (Nicer view of Github Issues)
 
-## Nightly Build
+### Nightly Build
 OpenWIS builds nightly on Jenkins under Cloudbees
 * https://openwis-association.ci.cloudbees.com/job/openwis-nightly/
-
-## General AWS & Cloudbees Issues (test stacks)
-* https://github.com/OpenWIS/openwis-deploy/issues
-
-## Developer Onboarding
-* Git - http://openwis.github.io/openwis/
-* Developer Platform - https://github.com/OpenWIS/openwis/wiki/Getting-Started/   

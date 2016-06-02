@@ -17,4 +17,4 @@
 * Support
   * [[Trouble Shooting | http://openwis.io/cms/index.php/forum]]  
   * [[Join the Forum | http://openwis.io/cms/index.php/forum]]  
-  * Contact:cmteam@metoffice.gov.uk
+  * [[Contact Us | OpenWIS-Contacts]]

@@ -15,6 +15,6 @@
   * [[Automated Testing | https://github.com/OpenWIS/openwis-automated-tests]]
   * [[Automated Deployment | https://github.com/OpenWIS/openwis-deploy]]
 * Support
-  * [[Trouble Shooting | http://openwis.io/cms/index.php/OpenWIS-Troubleshooting]]  
+  * [[Trouble Shooting | OpenWIS-Troubleshooting]]  
   * [[Join the Forum | http://openwis.io/cms/index.php/forum]]  
   * [[Contact Us | OpenWIS-Contacts]]

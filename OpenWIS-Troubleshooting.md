@@ -31,7 +31,7 @@ Some Issues for convenience which occasionally need attention are also documente
 ###Synchronization errors
 
 ####Issue
-There is a known issue whereby if multiple schedules run at the same time an issue can occur whereby several of the jobs con't succeed. This is due to the way the tranasaction is implemented and is an issue from 3.13 onwards.
+There is a known issue that if multiple schedules run at the same time an issue can occur whereby several of the jobs con't succeed (write dependencies check issues are reported in the logs). This is due to the way the transaction is implemented and is a known issue from 3.13 onwards.
 
 ####Solution / Guidance
 Schedules should be set up to run not the same time (Setting up schedules to run at least 1 minute apart solves the issue)

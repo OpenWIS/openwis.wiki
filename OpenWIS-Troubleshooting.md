@@ -25,3 +25,13 @@ Each repository can be accessed via the [[main OpenWIS page | https://github.com
 Some Issues for convenience which occasionally need attention are also documented here below for supporting integration:
 
 * Cloudbees IP Change - See https://github.com/OpenWIS/openwis-deploy/issues/6
+
+## Common Exceptions and Solution
+
+###Syncrhonization errors
+
+####Issue
+There is a known issue whereby if multiple schedules run at the same time an issue can occur whereby several of the jobs con't succeed. This is due to the way the tranasaction is implemented and is an issue from 3.13 onwards.
+
+####Solution / Guidance
+Schedules should be set up to run not the same time (Setting up schedules to run at least 1 minute apart solves the issue)

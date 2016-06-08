@@ -26,6 +26,8 @@ Some Issues for convenience which occasionally need attention are also documente
 
 * Cloudbees IP Change - See https://github.com/OpenWIS/openwis-deploy/issues/6
 
+For other issues with Cloudbees, their support available from their site should be used to create a new request https://cloudbees.zendesk.com/hc/en-us
+
 ## Common Exceptions and Solution
 
 ###Synchronization errors

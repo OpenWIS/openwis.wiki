@@ -28,7 +28,7 @@ Some Issues for convenience which occasionally need attention are also documente
 
 ## Common Exceptions and Solution
 
-###Syncrhonization errors
+###Synchronization errors
 
 ####Issue
 There is a known issue whereby if multiple schedules run at the same time an issue can occur whereby several of the jobs con't succeed. This is due to the way the tranasaction is implemented and is an issue from 3.13 onwards.

@@ -39,7 +39,7 @@ There is a known issue that if multiple schedules run at the same time an issue 
 Schedules should be set up to run not the same time (Setting up schedules to run at least 1 minute apart solves the issue)
 
 
-###SSOAdmin Tool fails during OpenAM Installation / Configuration 
+###SSOAdmin Tool fails during OpenAM Configuration 
 
 #### Issue
 

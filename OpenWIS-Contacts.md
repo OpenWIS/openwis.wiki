@@ -6,6 +6,6 @@
 
 ###CM TEAM 
   * **Mail**: cmteam@metoffice.gov.uk
-  * New Joiners / Contributors
-  * Development / Test / Integration
-  * Support
+  * For New Joiners / Contributors
+  * For Development / Test / Integration 
+  * For Support

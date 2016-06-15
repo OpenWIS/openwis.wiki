@@ -37,3 +37,30 @@ There is a known issue that if multiple schedules run at the same time an issue 
 
 ####Solution / Guidance
 Schedules should be set up to run not the same time (Setting up schedules to run at least 1 minute apart solves the issue)
+
+
+###SSOAdmin Tool fails during OpenAM Installation / Configuration 
+
+#### Issue
+
+The following exception is displayed while running the ssoAdminTool to configure OpenAM.
+```
+com.sun.identity.security.AMSecurityPropertiesException: AdminTokenAction:  FATAL ERROR: Cannot obtain Application SSO token.
+Check AMConfig.properties for the following properties
+        com.sun.identity.agents.app.username
+        com.iplanet.am.service.password
+```
+
+####Solution / Guidance
+
+This is generally because the **ssoAdminTool **cannot connect to the servce using the public Server URL you defin to communicate with OpenAM
+
+First 
+From Test run this command from the ssoAdminTools/bin directory to check the server being used
+
+```./ssoadm list-servers -u amAdmin -f passwd```
+
+should return ```<YOUR_PUBLIC_SERVER_HOST_NAME>/openam``` (e.g. http://wisadmin.openwis.io/openam)
+
+1. Ensure you can see out to this url from the openam box (e.g wget http://wisadmin.openwis.io/openam) and is resolve in your /etc/hosts file
+

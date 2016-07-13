@@ -40,7 +40,7 @@ There is a known issue that if multiple schedules run at the same time an issue 
 Schedules should be set up to run not the same time (Setting up schedules to run at least 1 minute apart solves the issue)
 
 
-###SSOAdmin Tool fails during OpenAM Configuration 
+
 
 #### Issue
 
@@ -65,3 +65,24 @@ should return ```<YOUR_PUBLIC_SERVER_HOST_NAME>/openam``` (e.g. http://wisadmin.
 
 1. Ensure you can see out to this url from the openam box (e.g wget http://wisadmin.openwis.io/openam) and is resolve in your /etc/hosts file
 
+
+###Connections refused or Connection Pool srops 
+
+####Issue
+
+OpenWIS User portal appears to return 0 records from the database (e.g. When retrieving disseminations options for a da ta request)
+
+On further examination on the database logs, connections are being left open and not closed gracefully resulting int firewall closing them prematurely
+
+####Solution / Guidance
+
+By default the tcp_keepalive_time is 7200 on RHEL 6.5 and above
+
+The solution is to decrease the tcp_keep_alive time to a period less that a firewall or other netwwork timeout setting which allow the connection to remain. 10 muinutes have been trialled witha production load 
+
+To do this the following needs to be run on the VM hosting the Database:
+
+
+```echo 600 > /proc/sys/net/ipv4/tcp_keepalive_time```
+
+Note: The OpenWIS application should employ appropriate connection handling so that they don't remain open which lead to these issues and mitigation. 

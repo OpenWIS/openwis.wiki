@@ -66,7 +66,7 @@ should return ```<YOUR_PUBLIC_SERVER_HOST_NAME>/openam``` (e.g. http://wisadmin.
 1. Ensure you can see out to this url from the openam box (e.g wget http://wisadmin.openwis.io/openam) and is resolve in your /etc/hosts file
 
 
-###Connections refused or Connection Pool srops 
+###Connections refused or Connection Pool Drops unexpectedly
 
 ####Issue
 

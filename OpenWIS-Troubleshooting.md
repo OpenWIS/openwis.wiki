@@ -54,7 +54,7 @@ Check AMConfig.properties for the following properties
 
 ####Solution / Guidance
 
-This is generally because the **ssoAdminTool **cannot connect to the servce using the public Server URL you defin to communicate with OpenAM
+This is generally because the **ssoAdminTool **cannot connect to the servce using the public Server URL you define to communicate with OpenAM
 
 First 
 From Test run this command from the ssoAdminTools/bin directory to check the server being used

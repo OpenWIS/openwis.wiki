@@ -85,4 +85,4 @@ To do this the following needs to be run on the VM hosting the Database:
 
 ```echo 600 > /proc/sys/net/ipv4/tcp_keepalive_time```
 
-Note: The OpenWIS application should employ appropriate connection handling so that they don't remain open which lead to these issues and mitigation. 
+**Note:** The OpenWIS application should employ appropriate connection handling so that they don't remain open which lead to these issues and mitigation. 

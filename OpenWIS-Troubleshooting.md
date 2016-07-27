@@ -78,7 +78,7 @@ On further examination on the database logs, connections are being left open and
 
 By default the tcp_keepalive_time is 7200 on RHEL 6.5 and above
 
-The solution is to decrease the tcp_keep_alive time to a period less that a firewall or other netwwork timeout setting which allow the connection to remain. 10 muinutes have been trialled witha production load 
+The solution is to decrease the tcp_keep_alive time to a period less that a firewall or other network timeout setting which allow the connection to remain. 10 minutes have been trialled with a production load 
 
 To do this the following needs to be run on the VM hosting the Database:
 

@@ -14,3 +14,7 @@ The Menu to the right will help you navigate the wiki and cover topics from soft
 ### Nightly Build
 OpenWIS builds nightly on Jenkins under Cloudbees
 * https://openwis-association.ci.cloudbees.com/job/openwis-nightly/
+
+### Documentation
+OpenWIS Documentation
+* http://openwis.github.io/openwis-documentation/

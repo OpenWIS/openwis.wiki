@@ -9,7 +9,7 @@ You will need the following:
 
 - [Java SE JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html): Oracle JDK 1.8
 - [Eclipse](http://www.eclipse.org/downloads/packages/eclipse-ide-java-ee-developers/mars2): Latest version for Java EE Developers
-- [Apache Maven 2.2.1](https://archive.apache.org/dist/maven/maven-2/2.2.1/binaries/apache-maven-2.2.1-bin.zip): Latest version of Maven 2
+- [Apache Maven 3](https://maven.apache.org/download.cgi): Latest version of Maven 3
 - [GitHub Desktop](https://desktop.github.com/): Latest version
 - [VirtualBox](https://www.virtualbox.org/wiki/Downloads): Latest version
 - [Vagrant](https://www.vagrantup.com/downloads.html): Latest version

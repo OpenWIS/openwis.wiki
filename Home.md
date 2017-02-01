@@ -4,6 +4,7 @@ The Menu to the right will help you navigate the wiki and cover topics from soft
 
 ### About WIS
 
+* http://openwis.github.io/openwis-documentation/ (project site)
 * http://openwis.io (new)
 * https://www.wmo.int/pages/prog/www/WIS/
 

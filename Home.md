@@ -8,8 +8,8 @@ The Menu to the right will help you navigate the wiki and cover topics from soft
 * https://www.wmo.int/pages/prog/www/WIS/
 
 ### Tasks / Issues 
-* Main - https://waffle.io/OpenWIS/openwis (Nicer view of Github Issues)
-* Integration - https://waffle.io/OpenWIS/openwis-deploy (Nicer view of Github Issues)
+* Backlog - http://openwis.github.io/openwis-documentation/backlog/
+* Kanban Board - http://openwis.github.io/openwis-documentation/kanban/
 
 ### Nightly Build
 OpenWIS builds nightly on Jenkins under Cloudbees

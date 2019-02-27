@@ -17,5 +17,26 @@ OpenWIS builds nightly on Jenkins under Cloudbees
 * https://openwis-association.ci.cloudbees.com/job/openwis-nightly/
 
 ### Documentation
-OpenWIS Documentation
+OpenWIS Documentation (_OpenWIS Association Web Site_)
 * http://openwis.github.io/openwis-documentation/
+BOM OpenWIS Documentation
+* 
+KMA OpenWIS Documentation
+* 
+UK Met Office OpenWIS Documentation
+* 
+MF OpenWIS Documentation
+* User and Admin Portal
+  * 
+* Data Harness
+  * 
+* Authentication (OpenAM/OpenDJ)
+NWS OpenWIS Documentation
+* 
+FMI OpenWIS Documentation
+* 
+MFI OpenWIS Documentation
+* 
+India OpenWIS Documentation
+* 
+

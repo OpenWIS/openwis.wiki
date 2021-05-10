@@ -6,6 +6,7 @@
   * [[3.14 Deployment Guide | v3.14:-Deployment-Instructions]]
   * [[3.14.5 Deployment Instructions | v3.14.5.1-Deployment-Instructions]]
   * [[3.14.10 Deployment Instructions | v3.14.10-Deployment-Instructions]]
+  * [[3.15 Deployment Instructions (BETA) | https://github.com/OpenWIS/openwis/wiki/v3.15.0-Deployment-Instructions]]
 * Development
   * [[Working with Git | http://openwis.github.io/openwis]]
   * [[ Getting Started | Getting-Started ]]
